@@ -14,6 +14,7 @@
   --color-support-orange: #f2903d;
   --color-support-red: #f1928d;
   --color-success: #d6e375;
+  --color-success-ink: #667018;
   --color-success-soft: #f7f9dc;
   --shadow-soft: 0 18px 55px rgba(79, 78, 78, 0.12);
   --shadow-phone: 0 26px 80px rgba(34, 34, 34, 0.25);
@@ -724,53 +725,78 @@
   text-align: center;
 }
 
-.share-hero {
+.answer-mini .phone-screen {
+  background: linear-gradient(180deg, white 0%, white 58%, var(--color-primary-faint) 100%);
+}
+
+.answer-card {
   display: grid;
   justify-items: center;
-  gap: 8px;
-  padding: 24px 16px 16px;
+  gap: 9px;
+  margin: 16px 12px 12px;
+  padding: 18px 12px 16px;
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 12px 28px rgba(3, 11, 23, 0.08);
   text-align: center;
 }
 
-.share-hero span {
-  display: grid;
-  place-items: center;
-  width: 66px;
-  height: 66px;
-  color: white;
-  background: var(--color-primary-dark);
-  border-radius: 50%;
+.answer-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-success-ink);
+  font-size: 2.05rem;
+  font-weight: 850;
+  line-height: 1;
 }
 
-.share-hero strong {
+.answer-card strong {
   color: var(--color-text);
-  font-size: 0.84rem;
+  font-size: 0.82rem;
+  line-height: 1.22;
 }
 
-.share-hero p {
+.answer-mini .answer-card p {
+  max-width: 130px;
   margin: 0;
   color: var(--color-muted);
   font-size: 0.66rem;
   line-height: 1.35;
 }
 
-.share-actions {
+.answer-details {
   display: grid;
-  gap: 8px;
+  gap: 7px;
   padding: 0 12px;
 }
 
-.share-actions span {
+.answer-details span {
   display: flex;
   align-items: center;
-  gap: 7px;
+  justify-content: space-between;
   min-height: 32px;
-  padding: 0 9px;
+  padding: 0 10px;
   color: var(--color-text);
+  background: white;
   border: 1px solid var(--color-border);
   border-radius: 7px;
   font-size: 0.66rem;
   font-weight: 680;
+}
+
+.answer-details strong {
+  color: var(--color-success-ink);
+  font-size: 0.62rem;
+}
+
+.answer-mini .answer-note {
+  margin: 10px 12px 0;
+  color: var(--color-primary-ink);
+  font-size: 0.64rem;
+  font-weight: 740;
+  text-align: center;
 }
 
 .workflow-card h3 {

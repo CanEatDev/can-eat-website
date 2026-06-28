@@ -6,9 +6,7 @@ import {
   Filter,
   FileText,
   HeartHandshake,
-  Link2,
   Mail,
-  MessageCircle,
   MapPin,
   Phone,
   ScanLine,
@@ -113,30 +111,32 @@ const ScanPreview = () => (
   </PhoneShell>
 )
 
-const SharePreview = () => (
-  <PhoneShell className="mini-phone">
-    <div className="mini-header">Del filter</div>
-    <div className="share-hero">
-      <span>
-        <Share2 size={30} />
+const AnswerPreview = () => (
+  <PhoneShell className="mini-phone answer-mini">
+    <div className="mini-header">Resultat</div>
+    <div className="answer-card">
+      <span className="answer-badge">
+        <Check size={21} strokeWidth={3} />
+        JA
       </span>
-      <strong>Del filteret ditt</strong>
-      <p>De får de samme innstillingene som deg.</p>
+      <strong>Melkesjokolade 200g Freia</strong>
+      <p>Dette produktet passer filtrene dine.</p>
     </div>
-    <div className="share-actions">
+    <div className="answer-details">
       <span>
-        <Link2 size={14} />
-        Del via lenke
+        Allergener
+        <strong>Ingen treff</strong>
       </span>
       <span>
-        <MessageCircle size={14} />
-        Send på melding
+        Ingredienser
+        <strong>Sjekket</strong>
       </span>
       <span>
-        <Mail size={14} />
-        Del via e-post
+        Tilsetninger
+        <strong>OK</strong>
       </span>
     </div>
+    <p className="answer-note">Dobbeltsjekk alltid produktet.</p>
   </PhoneShell>
 )
 
@@ -156,11 +156,11 @@ const workflow = [
     preview: <ScanPreview />,
   },
   {
-    icon: Share2,
-    title: 'Del filteret ditt',
+    icon: Check,
+    title: 'Få et tydelig svar',
     body:
-      'Del filteret med familie, venner og kolleger, så alle kan ta tryggere matvalg når dere spiser sammen.',
-    preview: <SharePreview />,
+      'CanEat viser JA eller NEI med en gang, slik at du ser om produktet passer filtrene dine før du legger det i handlekurven.',
+    preview: <AnswerPreview />,
   },
 ]
 
