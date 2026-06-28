@@ -9,7 +9,7 @@ html {
 body {
   min-width: 320px;
   margin: 0;
-  color: #030b17;
+  color: #222222;
   background: #ffffff;
   font-family:
     'Helvetica Neue',
@@ -32,7 +32,7 @@ a {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid rgba(148, 106, 126, 0.55);
+  outline: 3px solid rgba(193, 138, 164, 0.72);
   outline-offset: 4px;
 }
 

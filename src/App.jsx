@@ -17,9 +17,8 @@ import appIcon from './assets/brand/caneat-app-icon.png'
 import logoPurple from './assets/brand/caneat-logo-purple.png'
 import logoWhite from './assets/brand/caneat-logo-white.png'
 import allergyAisle from './assets/photos/allergy-aisle.jpg'
-import foodAccent from './assets/illustrations/food-accent.png'
+import bottomLine from './assets/illustrations/bottom-line.png'
 import happyAccent from './assets/illustrations/happy.png'
-import ingredientAccent from './assets/illustrations/ingredient-accent.png'
 import waveAccent from './assets/illustrations/wave.png'
 
 const appStoreUrl = 'https://apps.apple.com/no/app/caneat/id1623834840?l=nb'
@@ -260,8 +259,6 @@ function App() {
             aria-label="Eksempel på skann og resultat i CanEat"
           >
             <HeroPhone />
-            <img className="hero-accent hero-accent-left" src={ingredientAccent} alt="" />
-            <img className="hero-accent hero-accent-right" src={foodAccent} alt="" />
           </div>
         </section>
 
@@ -308,6 +305,7 @@ function App() {
               )
             })}
           </div>
+          <img className="workflow-landscape" src={bottomLine} alt="" />
         </section>
 
         <section className="confidence-section" aria-labelledby="confidence-title">
