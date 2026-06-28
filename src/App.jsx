@@ -43,6 +43,13 @@ import scanStep from './assets/steps/scan-step.png'
 
 const appStoreUrl = 'https://apps.apple.com/no/app/caneat/id1623834840?l=nb'
 const googlePlayUrl = 'https://play.google.com/store/apps/details?id=com.caneat'
+const basePath = import.meta.env.BASE_URL.replace(/\/$/, '')
+
+const withBasePath = (path) => {
+  if (!basePath) return path
+  if (path === '/') return `${basePath}/`
+  return `${basePath}${path}`
+}
 
 const testimonials = [
   'CanEat hjelper meg, som har dysleksi, med å være en god mamma for datteren min, som har cøliaki.',
@@ -316,16 +323,23 @@ const normalizePath = (path) => {
   return path.endsWith('/') ? path : `${path}/`
 }
 
+const stripBasePath = (path) => {
+  if (!basePath) return path
+  if (path === basePath) return '/'
+  if (path.startsWith(`${basePath}/`)) return path.slice(basePath.length) || '/'
+  return path
+}
+
 const Header = () => (
   <header className="site-header">
-    <a className="brand-link" href="/" aria-label="CanEat hjem">
+    <a className="brand-link" href={withBasePath('/')} aria-label="CanEat hjem">
       <img src={logoPurple} alt="CanEat" />
     </a>
     <nav aria-label="Hovedmeny">
-      <a href="/#features">Funksjoner</a>
-      <a href="/#how">Slik fungerer det</a>
-      <a href="/#download">Last ned</a>
-      <a href="/kontakt/">Kontakt</a>
+      <a href={withBasePath('/#features')}>Funksjoner</a>
+      <a href={withBasePath('/#how')}>Slik fungerer det</a>
+      <a href={withBasePath('/#download')}>Last ned</a>
+      <a href={withBasePath('/kontakt/')}>Kontakt</a>
     </nav>
   </header>
 )
@@ -337,10 +351,10 @@ const Footer = () => (
       <p>Know your food.</p>
     </div>
     <nav aria-label="Bunnmeny">
-      <a href="/om-oss/">Om oss</a>
-      <a href="/kontakt/">Kontakt</a>
-      <a href="/personvern/">Personvern</a>
-      <a href="/brukervilkar/">Brukervilkår</a>
+      <a href={withBasePath('/om-oss/')}>Om oss</a>
+      <a href={withBasePath('/kontakt/')}>Kontakt</a>
+      <a href={withBasePath('/personvern/')}>Personvern</a>
+      <a href={withBasePath('/brukervilkar/')}>Brukervilkår</a>
     </nav>
   </footer>
 )
@@ -516,7 +530,7 @@ const ContactPage = () => (
           Send e-post
           <ArrowRight size={18} aria-hidden="true" />
         </a>
-        <a className="secondary-action" href="/om-oss/">
+        <a className="secondary-action" href={withBasePath('/om-oss/')}>
           Les om CanEat
         </a>
       </div>
@@ -686,7 +700,7 @@ const NotFoundPage = () => (
       lead="Denne adressen finnes ikke i den lokale CanEat-siden."
     >
       <div className="subpage-actions">
-        <a className="primary-action" href="/">
+        <a className="primary-action" href={withBasePath('/')}>
           Gå til forsiden
           <ArrowRight size={18} aria-hidden="true" />
         </a>
@@ -696,7 +710,7 @@ const NotFoundPage = () => (
 )
 
 function App() {
-  const path = normalizePath(window.location.pathname)
+  const path = normalizePath(stripBasePath(window.location.pathname))
   const page =
     path === '/' ? (
       <HomePage />
