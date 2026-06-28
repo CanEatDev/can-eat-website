@@ -356,16 +356,6 @@ const HomePage = () => (
             Se hvordan det fungerer
           </a>
         </div>
-        <dl className="hero-proof">
-          <div>
-            <dt>Nesten</dt>
-            <dd>100.000 matvarer</dd>
-          </div>
-          <div>
-            <dt>For</dt>
-            <dd>allergier, preferanser og behov</dd>
-          </div>
-        </dl>
       </div>
 
       <div className="hero-visual" role="img" aria-label="Eksempel på skann og resultat i CanEat">
