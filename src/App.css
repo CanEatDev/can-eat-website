@@ -356,7 +356,7 @@
   z-index: 1;
   padding: 0 4px;
   background: white;
-  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-family: inherit;
   font-size: 0.74rem;
   letter-spacing: 0;
 }
