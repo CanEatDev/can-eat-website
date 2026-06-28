@@ -445,8 +445,7 @@ const HomePage = () => (
       </div>
     </section>
 
-    <section className="testimonials-section" aria-labelledby="testimonials-title">
-      <h2 id="testimonials-title">Dette sier brukerne våre</h2>
+    <section className="testimonials-section" aria-label="Tilbakemeldinger fra brukere">
       <div className="testimonial-grid">
         {testimonials.map((testimonial) => (
           <figure className="testimonial" key={testimonial}>
@@ -460,7 +459,7 @@ const HomePage = () => (
       <div className="download-card">
         <div>
           <h2 id="download-title">Last ned CanEat</h2>
-          <p>Kom i gang på sekunder. Prøv gratis i dag.</p>
+          <p>Kom i gang på sekunder.</p>
           <StoreButtons />
         </div>
         <div className="download-visual">

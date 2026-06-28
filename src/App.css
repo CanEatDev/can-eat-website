@@ -512,7 +512,6 @@
 .meal-copy h2,
 .subpage-hero h1,
 .page-section h2,
-.testimonials-section h2,
 .download-section h2 {
   margin: 0;
   color: var(--color-text);
@@ -905,15 +904,10 @@
   margin: 0 auto;
 }
 
-.testimonials-section h2 {
-  text-align: center;
-}
-
 .testimonial-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 26px;
-  margin-top: 42px;
 }
 
 .testimonial {
@@ -938,13 +932,6 @@
   font-size: 3rem;
   font-weight: 800;
   line-height: 0.65;
-}
-
-.testimonial figcaption {
-  margin-top: 18px;
-  color: var(--color-muted);
-  font-size: 0.92rem;
-  font-weight: 700;
 }
 
 .download-section {
