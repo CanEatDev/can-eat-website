@@ -29,18 +29,12 @@ import heroBerries from './assets/illustrations/hero-berries.png'
 import heroPlum from './assets/illustrations/hero-plum.png'
 import ingredientAccent from './assets/illustrations/ingredient-accent.png'
 import waveAccent from './assets/illustrations/wave.png'
+import answerStep from './assets/steps/answer-step.png'
+import filterStep from './assets/steps/filter-step.png'
+import scanStep from './assets/steps/scan-step.png'
 
 const appStoreUrl = 'https://apps.apple.com/no/app/caneat/id1623834840?l=nb'
 const googlePlayUrl = 'https://play.google.com/store/apps/details?id=com.caneat'
-
-const filters = [
-  ['Notter', true],
-  ['Peanotter', true],
-  ['Melk', false],
-  ['Egg', true],
-  ['Hvete/gluten', true],
-  ['Tilsetningsstoffer', true],
-]
 
 const testimonials = [
   'CanEat hjelper meg, som har dysleksi, med å være en god mamma for datteren min, som har cøliaki.',
@@ -49,6 +43,10 @@ const testimonials = [
 ]
 
 const StepNumber = ({ children }) => <span className="step-number">{children}</span>
+
+const StepPreview = ({ src }) => (
+  <img className="workflow-preview-image" src={src} alt="" loading="lazy" aria-hidden="true" />
+)
 
 const StoreButtons = ({ light = false }) => (
   <div className="store-buttons" aria-label="Last ned CanEat">
@@ -65,102 +63,27 @@ const StoreButtons = ({ light = false }) => (
   </div>
 )
 
-const Barcode = () => (
-  <div className="barcode" aria-hidden="true">
-    <span>7 038410 024516</span>
-  </div>
-)
-
-const Toggle = ({ active }) => (
-  <span className={active ? 'toggle toggle-active' : 'toggle'} aria-hidden="true">
-    <span />
-  </span>
-)
-
-const PhoneShell = ({ children, className = '' }) => (
-  <div className={`phone-shell ${className}`} aria-hidden="true">
-    <div className="phone-speaker" />
-    <div className="phone-screen">{children}</div>
-  </div>
-)
-
-const FilterPreview = () => (
-  <PhoneShell className="mini-phone">
-    <div className="mini-header">Mine filtre</div>
-    <div className="filter-list">
-      {filters.map(([name, active]) => (
-        <div className="filter-row" key={name}>
-          <span>{name}</span>
-          <Toggle active={active} />
-        </div>
-      ))}
-    </div>
-    <span className="mock-button">Legg til filter</span>
-  </PhoneShell>
-)
-
-const ScanPreview = () => (
-  <PhoneShell className="mini-phone scan-mini">
-    <div className="mini-header">Skann strekkode</div>
-    <div className="mini-scan-area">
-      <Barcode />
-      <div className="mini-scan-corners" />
-      <div className="scan-line" />
-    </div>
-    <div className="scan-hint">Hold telefonen stødig</div>
-  </PhoneShell>
-)
-
-const AnswerPreview = () => (
-  <PhoneShell className="mini-phone answer-mini">
-    <div className="mini-header">Resultat</div>
-    <div className="answer-card">
-      <span className="answer-badge">
-        <Check size={21} strokeWidth={3} />
-        JA
-      </span>
-      <strong>Melkesjokolade 200g Freia</strong>
-      <p>Dette produktet passer filtrene dine.</p>
-    </div>
-    <div className="answer-details">
-      <span>
-        Allergener
-        <strong>Ingen treff</strong>
-      </span>
-      <span>
-        Ingredienser
-        <strong>Sjekket</strong>
-      </span>
-      <span>
-        Tilsetninger
-        <strong>OK</strong>
-      </span>
-    </div>
-    <p className="answer-note">Dobbeltsjekk alltid produktet.</p>
-  </PhoneShell>
-)
-
 const workflow = [
   {
     icon: SlidersHorizontal,
     title: 'Filtrer bort det du ikke vil spise',
     body:
       'Velg ingredienser, allergener, tilsetningsstoffer, kjøtt eller andre ting du ikke vil ha i maten. CanEat husker preferansene dine.',
-    preview: <FilterPreview />,
+    preview: <StepPreview src={filterStep} />,
   },
   {
     icon: ScanLine,
     title: 'Skann strekkoden',
     body:
       'Pek kameraet mot strekkoden på et produkt. CanEat sjekker innholdet mot dine filtre i vår database med nesten 100.000 matvarer.',
-    preview: <ScanPreview />,
+    preview: <StepPreview src={scanStep} />,
   },
   {
     icon: Check,
     title: 'Få et tydelig svar',
     body:
       'CanEat viser JA eller NEI med en gang, slik at du ser om produktet passer filtrene dine før du legger det i handlekurven.',
-    preview: <AnswerPreview />,
+    preview: <StepPreview src={answerStep} />,
   },
 ]
 
