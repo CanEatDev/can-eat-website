@@ -27,6 +27,8 @@ import allergyAisle from './assets/photos/allergy-aisle.jpg'
 import bottomLine from './assets/illustrations/bottom-line.png'
 import foodAccent from './assets/illustrations/food-accent.png'
 import happyAccent from './assets/illustrations/happy.png'
+import heroBerries from './assets/illustrations/hero-berries.png'
+import heroPlum from './assets/illustrations/hero-plum.png'
 import ingredientAccent from './assets/illustrations/ingredient-accent.png'
 import waveAccent from './assets/illustrations/wave.png'
 
@@ -368,8 +370,8 @@ const HomePage = () => (
 
       <div className="hero-visual" role="img" aria-label="Eksempel på skann og resultat i CanEat">
         <HeroPhone />
-        <img className="hero-accent hero-accent-left" src={foodAccent} alt="" />
-        <img className="hero-accent hero-accent-right" src={ingredientAccent} alt="" />
+        <img className="hero-accent hero-accent-left" src={heroPlum} alt="" />
+        <img className="hero-accent hero-accent-right" src={heroBerries} alt="" />
       </div>
     </section>
 

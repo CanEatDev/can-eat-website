@@ -194,22 +194,22 @@
   position: absolute;
   z-index: 0;
   height: auto;
-  opacity: 0.74;
+  opacity: 0.8;
   pointer-events: none;
 }
 
 .hero-accent-left {
-  left: 10px;
-  bottom: 22px;
-  width: 92px;
-  transform: rotate(-8deg);
+  left: 20px;
+  bottom: 36px;
+  width: 86px;
+  transform: rotate(-10deg);
 }
 
 .hero-accent-right {
-  right: -14px;
-  top: 88px;
-  width: 104px;
-  transform: rotate(7deg);
+  right: -48px;
+  top: 96px;
+  width: 148px;
+  transform: rotate(10deg);
 }
 
 .phone-shell {
