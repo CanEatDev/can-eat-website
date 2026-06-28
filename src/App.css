@@ -133,14 +133,15 @@
   justify-content: center;
   gap: 10px;
   padding: 0 26px;
-  color: white;
-  background: var(--color-primary-dark);
-  box-shadow: 0 14px 32px rgba(79, 78, 78, 0.18);
+  color: var(--color-text);
+  background: var(--color-primary);
+  box-shadow: 0 14px 32px rgba(193, 138, 164, 0.32);
   font-weight: 750;
 }
 
 .primary-action:hover {
-  background: #222222;
+  color: white;
+  background: var(--color-primary-ink);
 }
 
 .secondary-action {
