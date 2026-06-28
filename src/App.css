@@ -154,8 +154,22 @@
 .hero-visual {
   position: relative;
   display: grid;
-  justify-items: center;
+  place-items: center;
   min-height: 560px;
+  overflow: visible;
+}
+
+.hero-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  width: clamp(1060px, 86vw, 1320px);
+  max-width: none;
+  height: auto;
+  transform: translate(-50%, -50%);
+  user-select: none;
+  pointer-events: none;
 }
 
 .hero-accent {
@@ -1397,17 +1411,10 @@
     overflow: hidden;
   }
 
-  .hero-phone {
-    width: min(248px, calc(100vw - 84px));
-    border-radius: 36px;
-  }
-
-  .hero-phone .phone-screen {
-    min-height: 478px;
-  }
-
-  .hero-phone .scanner-preview {
-    height: 196px;
+  .hero-image {
+    top: 0;
+    width: min(920px, 235vw);
+    transform: translateX(-50%);
   }
 
   .hero-accent {
@@ -1544,5 +1551,9 @@
 
   .hero-visual {
     height: 194px;
+  }
+
+  .hero-image {
+    width: min(820px, 236vw);
   }
 }

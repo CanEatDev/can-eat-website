@@ -2,7 +2,6 @@ import {
   ArrowRight,
   Building2,
   Check,
-  ChevronRight,
   ExternalLink,
   Filter,
   FileText,
@@ -24,6 +23,7 @@ import appIcon from './assets/brand/caneat-app-icon.png'
 import logoPurple from './assets/brand/caneat-logo-purple.png'
 import logoWhite from './assets/brand/caneat-logo-white.png'
 import allergyAisle from './assets/photos/allergy-aisle.jpg'
+import topImage from './assets/photos/top-image.png'
 import bottomLine from './assets/illustrations/bottom-line.png'
 import foodAccent from './assets/illustrations/food-accent.png'
 import happyAccent from './assets/illustrations/happy.png'
@@ -84,50 +84,6 @@ const PhoneShell = ({ children, className = '' }) => (
     <div className="phone-speaker" />
     <div className="phone-screen">{children}</div>
   </div>
-)
-
-const HeroPhone = () => (
-  <PhoneShell className="hero-phone">
-    <div className="phone-topbar">
-      <img src={logoPurple} alt="" />
-      <span />
-    </div>
-    <div className="scanner-preview">
-      <img src={allergyAisle} alt="" />
-      <div className="scan-corners">
-        <Barcode />
-      </div>
-      <div className="scan-line" />
-    </div>
-    <div className="result-card">
-      <div className="result-heading">
-        <span className="result-icon">
-          <Check size={26} strokeWidth={3} />
-        </span>
-        <div>
-          <strong>JA</strong>
-          <p>Dette produktet passer dine filtre.</p>
-        </div>
-      </div>
-      <div className="result-list">
-        {['Ingredienser', 'Allergener', 'Næringsinnhold'].map((item) => (
-          <span key={item}>
-            {item}
-            <ChevronRight size={15} />
-          </span>
-        ))}
-      </div>
-    </div>
-    <div className="phone-tabs">
-      <span className="active">
-        <ScanLine size={15} />
-        Skann
-      </span>
-      <span>Historikk</span>
-      <span>Filtre</span>
-      <span>Mer</span>
-    </div>
-  </PhoneShell>
 )
 
 const FilterPreview = () => (
@@ -358,8 +314,13 @@ const HomePage = () => (
         </div>
       </div>
 
-      <div className="hero-visual" role="img" aria-label="Eksempel på skann og resultat i CanEat">
-        <HeroPhone />
+      <div className="hero-visual">
+        <img
+          className="hero-image"
+          src={topImage}
+          alt="CanEat appen viser et JA-resultat for Freia melkesjokolade"
+          fetchPriority="high"
+        />
         <img className="hero-accent hero-accent-left" src={heroPlum} alt="" />
         <img className="hero-accent hero-accent-right" src={heroBerries} alt="" />
       </div>
