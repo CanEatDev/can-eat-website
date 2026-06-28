@@ -114,67 +114,182 @@ const socialLinks = [
   ['LinkedIn', 'https://www.linkedin.com/company/caneat/'],
 ]
 
-const legalPages = {
-  '/personvern/': {
-    icon: Shield,
-    title: 'Personvern',
-    lead:
-      'CanEat skal gjøre matvalg tryggere uten å samle inn mer informasjon enn tjenesten trenger.',
-    intro:
-      'Denne siden er en ryddig, lesbar presentasjon av hvordan CanEat behandler informasjon knyttet til appen og nettstedet.',
+const privacyPage = {
+  icon: Shield,
+  title: 'Personvern',
+  lead:
+    'CanEat skal gjøre matvalg tryggere uten å samle inn mer informasjon enn tjenesten trenger.',
+  intro:
+    'Denne siden starter med en enkel oppsummering. Lenger ned finner du den fullstendige personvernpolicyen og brukervilkårene for appen CanEat.',
+  sections: [
+    {
+      title: 'Informasjon vi bruker',
+      body:
+        'Vi bruker informasjon du selv legger inn i appen, slik som filtre og matpreferanser, for å gi deg riktige svar når du skanner eller søker etter produkter.',
+    },
+    {
+      title: 'Hvorfor vi bruker informasjonen',
+      body:
+        'Informasjonen brukes til å levere tjenesten, forbedre produktdatabasen, håndtere support og gjøre appopplevelsen mer relevant for deg.',
+    },
+    {
+      title: 'Deling og lagring',
+      body:
+        'CanEat selger ikke personopplysninger. Data deles bare når det er nødvendig for drift, sikkerhet, support eller lovpålagte forpliktelser.',
+    },
+    {
+      title: 'Dine valg',
+      body:
+        'Du kan kontakte oss for innsyn, retting eller sletting av informasjon knyttet til deg. Du kan også administrere filtrene dine direkte i appen.',
+    },
+  ],
+  fullPolicy: {
+    title: 'Fullstendig policy',
+    lead: 'Brukervilkår og personvern for appen CanEat',
+    intro: 'CanEat eies og driftes av CCE AS.',
     sections: [
       {
-        title: 'Informasjon vi bruker',
-        body:
-          'Vi bruker informasjon du selv legger inn i appen, slik som filtre og matpreferanser, for å gi deg riktige svar når du skanner eller søker etter produkter.',
+        title: 'Formålet med CanEat',
+        paragraphs: [
+          'CanEat er en app/nettside som bedrer livskvaliteten til dem med kostholdsrelaterte sykdommer og behov. I CanEat kan brukerne lage filtre (lister) over det de ikke kan spise. Listene kan deles med venner og bekjente. Ved hjelp av mobiltelefonens kamera, scannes strekkodene på matvarer for å få opp om en matvare kan spises eller ikke, enten ut ifra egne filtre eller basert på en sammensatt liste.',
+          'Basert på filtrene kan brukeren motta tilbud og nyheter fra CanEat sine samarbeidspartnere.',
+        ],
       },
       {
-        title: 'Hvorfor vi bruker informasjonen',
-        body:
-          'Informasjonen brukes til å levere tjenesten, forbedre produktdatabasen, håndtere support og gjøre appopplevelsen mer relevant for deg.',
+        title: 'Vilkår for bruk',
+        paragraphs: [
+          'Denne tjenesten skal alltid brukes i samsvar med de vilkår som er fastsatt her og etter gjeldende lovgivning. Brukeren er ansvarlig for egen bruk av tjenesten, herunder at bruken av applikasjonen skjer til aktverdige og lovlige formål.',
+          'Ved å akseptere denne avtalen plikter brukeren å holde Caneat og CanEats tjenestetilbydere skadesløs for ethvert tap og utgifter som brukeren selv er skyld i, eller som oppstår ved brudd på disse vilkår eller krenkelser overfor tredjepart.',
+          'Brukeren er videre ansvarlig for at all informasjon som lastes opp i applikasjonen er i tråd med gjeldende lovgivning og ikke innebærer en krenkelse av andres opphavsrettigheter, kontraktsrettigheter eller andre rettigheter som er tilhørende en annen fysisk eller juridisk tredjepart. All informasjon du registerer må være sannferdig, og tilhøre deg. Du er også ansvarlig for sikkerheten til passordet ditt, og er ansvarlig for bruk eller uautorisert bruk under ditt brukernavn. Videredistribusjon av opplysninger som hentes ut av applikasjonen skal ikke forekomme uten særskilt tillatelse.',
+        ],
       },
       {
-        title: 'Deling og lagring',
-        body:
-          'CanEat selger ikke personopplysninger. Data deles bare når det er nødvendig for drift, sikkerhet, support eller lovpålagte forpliktelser.',
+        title: 'Samtykke',
+        paragraphs: ['Ved å bruke CanEat samtykker du til at:'],
+        items: [
+          'CanEat lagrer dine personopplysninger. Du kan når som helst trekke tilbake samtykket ditt.',
+          'CanEat noen ganger kan sende deg spørsmål direkte i appen.',
+          'CanEat kan sende deg tilbud og nyheter basert på filtrene dine.',
+        ],
       },
       {
-        title: 'Dine valg',
-        body:
-          'Du kan kontakte oss for innsyn, retting eller sletting av informasjon knyttet til deg. Du kan også administrere filtrene dine direkte i appen.',
-      },
-    ],
-  },
-  '/brukervilkar/': {
-    icon: FileText,
-    title: 'Brukervilkår',
-    lead:
-      'CanEat er et hjelpemiddel for å ta bedre matvalg. Vilkårene forklarer rammene for bruk av appen og informasjonen den viser.',
-    intro:
-      'Vilkårene bør leses sammen med personvernerklæringen og den informasjonen du får i appen.',
-    sections: [
-      {
-        title: 'Bruk av tjenesten',
-        body:
-          'Du kan bruke CanEat til å sette opp filtre, skanne produkter og dele filteret ditt med andre. Du er ansvarlig for at filtrene dine stemmer med egne behov.',
+        title: 'Personopplysninger',
+        paragraphs: [
+          'Hvilke personopplysninger lagrer CanEat om meg? Fornavn, etternavn, telefonnummer, e-post og profilbilde.',
+          'Hvorfor lagres personopplysningene mine? Vi lagrer disse dataene for å gi en så god og trygg opplevelse som mulig når filtre deles mellom brukere.',
+          'Hvordan lagres opplysningene mine? Personopplysninger lagres i henhold til enhver tid gjeldende personlovgivning i Norge.',
+          'Personopplysningen som nevnt ovenfor lagres lagres i sikker database. Lagring skjer i Google Cloud Firebase Europe West region.',
+          'Dataene er ikke kryptert, men lagres i samsvar med påkrevde retningslinjer for trygg og forsvarlig lagring av data.',
+          'Hvor lenge lagrer vi opplysningene om deg? Vi lagrer dine personopplysninger i 6 måneder etter siste bruk. Eventuelt inntil du selv sletter brukeren din.',
+          'Hvem kan se personopplysningene mine? Personopplysninger deles med andre brukere på brukernes eget initiativ. Fornavn og etternavn, samt det filteret som du ønsker å dele vil være synlig for den eller de som har tilgang.',
+          'Du kan alltid se hvem som har tilgang til filtrene dine og kan når som helst trekke tilbake delingen.',
+          'Hvordan kan jeg slette personopplysningene mine? Ved å slette profilen din slettes alle dataene dine hos oss.',
+        ],
       },
       {
-        title: 'Produktinformasjon',
-        body:
-          'CanEat jobber for å vise oppdatert og nyttig produktinformasjon, men ingredienser og merking kan endre seg. Kontroller alltid emballasjen ved alvorlige allergier.',
+        title: 'Ansvarlig for personopplysninger og personvern',
+        paragraphs: [
+          'Behandlingsansvarlig kan treffes på epost eller telefon:',
+          'Epost: cecilie@caneat.no',
+          'Telefon: +47 91367619',
+        ],
       },
       {
-        title: 'Abonnement og tilgang',
-        body:
-          'Eventuelle kjøp, prøveperioder eller abonnement håndteres gjennom appbutikkene og følger vilkårene som vises der.',
+        title: 'Abonnement - CanEat Premium',
+        items: [
+          'CanEat tilbyr et auto-fornybart abonnement (CanEat Premium) som gir brukeren utvidet funksjonalitet i appen.',
+          'Abonnementet fornyes automatisk hver måned med mindre det sies opp senest 24 timer før inneværende periode utløper.',
+          'Betalingen belastes din Apple-ID-konto/Google play-konto ved bekreftelse av kjøpet.',
+          'Fornyelse belastes samme Apple-ID-konto/Google play-konto innen 24 timer før inneværende periode utløper.',
+          'Du kan administrere og si opp abonnementet ditt når som helst via enhetens Innstillinger -> Apple-ID -> Abonnementer.',
+          'Eventuell ubrukt del av en gratis prøveperiode går tapt når brukeren kjøper et abonnement.',
+          'Vi lagrer ikke betalingskortinformasjon; betaling og fakturering håndteres av Apple gjennom App Store/Google - Google play-store.',
+        ],
+      },
+      {
+        title: 'Bruk av statistikk',
+        paragraphs: [
+          'CanEat kan bruke statistikk om brukerens aktivitet. Statistikken vil være anonymisert og aggregert slik at CanEat ikke kan spore opplysningene vi samler inn tilbake til den enkelte bruker.',
+          'Statistikken vil bli brukt til å:',
+        ],
+        items: [
+          'Måle effekten av CanEat slik at vi hele tiden kan følge med på om CanEat faktisk øker livskvaliteten til brukerne våre.',
+          'Kunne gi deg relevante tilbud og nyheter i appen.',
+        ],
+      },
+      {
+        title: 'Deling av data',
+        paragraphs: [
+          'CanEat vil ikke dele dine personopplysninger til tredjepart. Anonymisert og aggregert statistikk vil brukes for å kunne gi en best mulig brukeropplevelse.',
+        ],
+      },
+      {
+        title: 'Ansvarsfraskrivelse',
+        paragraphs: [
+          'Tjenesten leveres av CanEat som den til enhver tid er.',
+          'Nettstedet og applikasjonen kan inneholde linker til andre nettsteder, opplastede filer eller annen informasjon som er generert av andre brukere og tredjeparter. CanEat plikter ikke å føre kontroll, og er heller ikke ansvarlig for tap eller ulempe, for deg eller tredjepersoner, forårsaket av slikt innhold.',
+          'CanEat forbeholder seg retten til å foreta oppdateringer og utbedringer av tjenesten uten å informere om dette. Ved annet planlagt vedlikehold og utbedring av webside og applikasjon, som fører til lengre tjenesteavbrudd og nedetid, skal CanEat tilstrebe å informere deg om på forhånd.',
+          'CanEats tjenester aktualiserer ikke erstatningsansvar for direkte tap eller skader. CanEat er under enhver omstendighet ikke ansvarlig for indirekte eller direkte tap som følge av bruk eller mangler ved tjenesten, herunder tap ved driftsavbrudd hos tjenestemottaker, tapt fortjeneste eller kostnad som følge av at kontrakt med tredjemann faller bort eller ikke blir riktig oppfylt. CanEat er heller ikke ansvarlig for tapt informasjon eller data, som følge av endring eller avslutting av tjenesten, planlagt- eller ikke-planlagt tjenesteavbrudd, vedlikehold og utbedring, eller andre uforutsette hendelser, inkludert, men ikke begrenset til force majeure-omstendigheter.',
+          'Feil i innholdsfortegnelse og næringsinnhold kan forekomme. CanEat er på ingen måte ansvarlig for skader som måtte oppstå i forbindelse med feil i innholdsfortegnelser og næringsinnhold.',
+        ],
+      },
+      {
+        title: 'Opphavsrett',
+        paragraphs: [
+          'Alt materiale, innhold og data som legges ut på CanEats produkt, i tillegg til produktets design og kildekode, er underlagt opphavsrett til åndsverk, varemerkerettigheter, databaserettigheter og / eller andre immaterielle rettigheter. Det er ulovlig å fullstendig eller delvis kopiere, endre, distribuere, bruke eller reprodusere produktets innhold uten skriftlig forhåndstillatelse fra CanEat.',
+        ],
+      },
+      {
+        title: 'Lovvalg og verneting',
+        paragraphs: [
+          'Brukervilkårene er underlagt og skal tolkes i samsvar med norsk rett. Enhver tvist som springer ut av brukervilkårene, og som ikke løses i minnelighet, skal behandles av norske domstoler. Verneting blir i Bergen.',
+        ],
       },
       {
         title: 'Endringer',
-        body:
-          'CanEat kan oppdatere tjenesten, innholdet og vilkårene. Vesentlige endringer kommuniseres på en tydelig måte.',
+        paragraphs: [
+          'Vi kan fra tid til annen komme til å endre vår personvernpolicy for å følge lovmessige krav samt vår egen praksis for innsamling og behandling av data.',
+        ],
       },
     ],
   },
+}
+
+const termsPage = {
+  icon: FileText,
+  title: 'Brukervilkår',
+  lead:
+    'CanEat er et hjelpemiddel for å ta bedre matvalg. Vilkårene forklarer rammene for bruk av appen og informasjonen den viser.',
+  intro:
+    'Vilkårene bør leses sammen med personvernerklæringen og den informasjonen du får i appen.',
+  sections: [
+    {
+      title: 'Bruk av tjenesten',
+      body:
+        'Du kan bruke CanEat til å sette opp filtre, skanne produkter og dele filteret ditt med andre. Du er ansvarlig for at filtrene dine stemmer med egne behov.',
+    },
+    {
+      title: 'Produktinformasjon',
+      body:
+        'CanEat jobber for å vise oppdatert og nyttig produktinformasjon, men ingredienser og merking kan endre seg. Kontroller alltid emballasjen ved alvorlige allergier.',
+    },
+    {
+      title: 'Abonnement og tilgang',
+      body:
+        'Eventuelle kjøp, prøveperioder eller abonnement håndteres gjennom appbutikkene og følger vilkårene som vises der.',
+    },
+    {
+      title: 'Endringer',
+      body:
+        'CanEat kan oppdatere tjenesten, innholdet og vilkårene. Vesentlige endringer kommuniseres på en tydelig måte.',
+    },
+  ],
+}
+
+const legalPages = {
+  '/personvern/': privacyPage,
+  '/privacy/': privacyPage,
+  '/brukervilkar/': termsPage,
 }
 
 const normalizePath = (path) => {
@@ -460,8 +575,37 @@ const AboutPage = () => (
   </main>
 )
 
+const getSectionId = (title) => title.toLowerCase().replaceAll(' ', '-')
+
+const LegalBlock = ({ section, titleLevel = 'h2' }) => {
+  const Heading = titleLevel
+
+  return (
+    <section className="legal-block" id={getSectionId(section.title)}>
+      <Heading>{section.title}</Heading>
+      {section.body ? <p>{section.body}</p> : null}
+      {section.paragraphs?.map((paragraph) => (
+        <p key={paragraph}>{paragraph}</p>
+      ))}
+      {section.items ? (
+        <ul>
+          {section.items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      ) : null}
+    </section>
+  )
+}
+
 const LegalPage = ({ page }) => {
   const Icon = page.icon
+  const navSections = [
+    ...page.sections,
+    ...(page.fullPolicy
+      ? [{ title: page.fullPolicy.title, id: 'fullstendig-policy' }, ...page.fullPolicy.sections]
+      : []),
+  ]
 
   return (
     <main className="page-main">
@@ -471,23 +615,27 @@ const LegalPage = ({ page }) => {
 
       <section className="legal-layout">
         <aside className="legal-nav" aria-label={`${page.title} innhold`}>
-          {page.sections.map((section) => (
-            <a href={`#${section.title.toLowerCase().replaceAll(' ', '-')}`} key={section.title}>
+          {navSections.map((section) => (
+            <a href={`#${section.id ?? getSectionId(section.title)}`} key={section.title}>
               {section.title}
             </a>
           ))}
         </aside>
         <div className="legal-content">
           {page.sections.map((section) => (
-            <section
-              className="legal-block"
-              id={section.title.toLowerCase().replaceAll(' ', '-')}
-              key={section.title}
-            >
-              <h2>{section.title}</h2>
-              <p>{section.body}</p>
-            </section>
+            <LegalBlock section={section} key={section.title} />
           ))}
+          {page.fullPolicy ? (
+            <section className="legal-full-policy" id="fullstendig-policy">
+              <div className="legal-full-policy-heading">
+                <h2>{page.fullPolicy.lead}</h2>
+                <p>{page.fullPolicy.intro}</p>
+              </div>
+              {page.fullPolicy.sections.map((section) => (
+                <LegalBlock section={section} key={section.title} titleLevel="h3" />
+              ))}
+            </section>
+          ) : null}
           <div className="legal-contact">
             <strong>Kontakt</strong>
             <p>
