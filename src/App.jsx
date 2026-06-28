@@ -365,9 +365,6 @@ const HomePage = () => (
             Prøv gratis
             <ArrowRight size={18} aria-hidden="true" />
           </a>
-          <a className="secondary-action" href="#how">
-            Se hvordan det fungerer
-          </a>
         </div>
       </div>
 
