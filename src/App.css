@@ -857,6 +857,7 @@
 
 .meal-visual {
   position: relative;
+  isolation: isolate;
 }
 
 .meal-photo {
@@ -879,7 +880,7 @@
 
 .meal-accent {
   position: absolute;
-  z-index: 0;
+  z-index: 2;
   height: auto;
   pointer-events: none;
 }
