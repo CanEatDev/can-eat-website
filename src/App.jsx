@@ -29,6 +29,14 @@ import heroBerries from './assets/illustrations/hero-berries.png'
 import heroPlum from './assets/illustrations/hero-plum.png'
 import ingredientAccent from './assets/illustrations/ingredient-accent.png'
 import waveAccent from './assets/illustrations/wave.png'
+import dogaLogo from './assets/partners/doga.jpg'
+import eitriLogo from './assets/partners/eitri.jpg'
+import helseBergenLogo from './assets/partners/helse-bergen.png'
+import impactHubBergenLogo from './assets/partners/impact-hub-bergen.png'
+import impactStartupLogo from './assets/partners/impact-startup.png'
+import innovasjonNorgeLogo from './assets/partners/innovasjon-norge.png'
+import norskColiakiforeningLogo from './assets/partners/norsk-coliakiforening.png'
+import visBergenLogo from './assets/partners/vis-bergen.png'
 import answerStep from './assets/steps/answer-step.png'
 import filterStep from './assets/steps/filter-step.png'
 import scanStep from './assets/steps/scan-step.png'
@@ -40,6 +48,17 @@ const testimonials = [
   'CanEat hjelper meg, som har dysleksi, med å være en god mamma for datteren min, som har cøliaki.',
   'Endelig kan sønnen min gå til venner uten å måtte ringe hjem hver gang han skal spise noe.',
   'CanEat er helt fantastisk for besteforeldrene til sønnen min, som har cøliaki.',
+]
+
+const partners = [
+  ['VIS Bergen', visBergenLogo],
+  ['Norsk cøliakiforening', norskColiakiforeningLogo],
+  ['Innovasjon Norge', innovasjonNorgeLogo],
+  ['Helse Bergen', helseBergenLogo],
+  ['DOGA', dogaLogo],
+  ['Eitri Medical Incubator', eitriLogo],
+  ['Impact Hub Bergen', impactHubBergenLogo],
+  ['Impact Startup', impactStartupLogo],
 ]
 
 const StepNumber = ({ children }) => <span className="step-number">{children}</span>
@@ -444,6 +463,19 @@ const HomePage = () => (
           </figure>
         ))}
       </div>
+    </section>
+
+    <section className="partners-section" id="samarbeidspartnere" aria-labelledby="partners-title">
+      <div className="section-heading">
+        <h2 id="partners-title">Samarbeidspartnere og støttespillere</h2>
+      </div>
+      <ul className="partner-grid">
+        {partners.map(([name, logo]) => (
+          <li className="partner-logo" key={name}>
+            <img src={logo} alt={name} loading="lazy" />
+          </li>
+        ))}
+      </ul>
     </section>
 
     <section className="download-section" id="download" aria-labelledby="download-title">

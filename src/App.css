@@ -950,9 +950,42 @@
   line-height: 0.65;
 }
 
-.download-section {
+.partners-section {
   padding: 76px 0;
   background: var(--color-primary-faint);
+}
+
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  width: var(--container);
+  margin: 34px auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.partner-logo {
+  display: grid;
+  place-items: center;
+  min-height: 142px;
+  padding: 24px;
+  background: white;
+  border: 1px solid rgba(193, 138, 164, 0.2);
+  border-radius: var(--radius-md);
+  box-shadow: 0 16px 44px rgba(79, 78, 78, 0.07);
+}
+
+.partner-logo img {
+  display: block;
+  width: min(100%, 190px);
+  max-height: 72px;
+  object-fit: contain;
+}
+
+.download-section {
+  padding: 76px 0;
+  background: white;
 }
 
 .download-card {
@@ -1406,6 +1439,10 @@
     grid-template-columns: 1fr;
   }
 
+  .partner-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .workflow-card {
     max-width: 520px;
     margin: 0 auto;
@@ -1520,8 +1557,23 @@
   }
 
   .workflow-section,
-  .meal-section {
+  .meal-section,
+  .partners-section {
     padding: 70px 0;
+  }
+
+  .partner-grid {
+    gap: 12px;
+    margin-top: 26px;
+  }
+
+  .partner-logo {
+    min-height: 118px;
+    padding: 18px;
+  }
+
+  .partner-logo img {
+    max-height: 56px;
   }
 
   .workflow-card {
@@ -1642,5 +1694,9 @@
 
   .hero-image {
     width: min(984px, 283vw);
+  }
+
+  .partner-grid {
+    grid-template-columns: 1fr;
   }
 }
